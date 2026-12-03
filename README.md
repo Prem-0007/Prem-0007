@@ -49,40 +49,25 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:39ff14,100:00ffd5&height=2" width="100%" alt="" />
 
-## `>_ tech_stack`
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" alt="Frontend" />
-
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,prisma,rabbitmq&theme=dark" alt="Backend" />
-
-**Database**<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase&theme=dark" alt="Database" />
-
-**Programming & AI/ML**<br/>
-<img src="https://skillicons.dev/icons?i=java,python,js,sklearn&theme=dark" alt="Programming and AI/ML" />
-
-**Deployment & tools**<br/>
-<img src="https://skillicons.dev/icons?i=vercel,netlify,git,github,figma&theme=dark" alt="Deployment and tools" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39ff14,100:00ffd5&height=2" width="100%" alt="" />
-
 ## `>_ featured_projects`
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🛡️ **SentinelNet** (`phishshield-ai-omnikon2026`) | AI-powered network threat detection platform, built for the Omnikon National Hackathon 2026 | Python, ML, Web |
-| 🏫 **CollegeSphere** | College comparison, admissions predictor, mobile-responsive UI | Next.js 15, TypeScript, Tailwind, Prisma, Neon, Vercel |
-| 🍔 **FoodRush** | Full food delivery app with Stripe payments and an AI review analyzer | MERN, Stripe |
-| 📦 [**Inventory Management System**](https://inventory-management-system-4a65.vercel.app/login) ([repo](https://github.com/Prem-0007/Inventory_Management_System)) | Role-based inventory app with auth and dashboards | MERN, Vercel |
-| 🔐 **Network Threat & Intrusion Profiler** | Intrusion detection on the NSL-KDD dataset | Python, Random Forest, Isolation Forest |
-| 📈 **Sales Forecasting & Demand Intelligence** | EDA, forecasting, clustering and an interactive dashboard | SARIMA, Prophet, XGBoost, K-Means, Streamlit |
-| 🎤 **Interview Trainer Agent** | RAG-based interview coach with ATS resume analysis and PDF export | IBM watsonx.ai, FAISS, HuggingFace |
-| ♻️ **AI WasteWise** | Smart waste segregation & sustainability assistant (SDG 12 / 11 / 13) | React, Vite, LLM, Vercel |
-| 💼 **CareerVerse** | Job portal backend | Node.js, Express |
-| 🎓 **EventHive · EduSphere · MedCore · TastyBite · MES Control** | MERN apps with glassmorphic UI and dark/light mode | MERN |
-| 🌐 [**Personal Portfolio**](https://prem-portfolio-six-tau.vercel.app) | Live portfolio with projects, experience and certifications | HTML, CSS, JS, Vercel |
+| Project | What it does | Stack | Repo | Live |
+|---|---|---|---|---|
+| 🛡️ **SentinelNet** | AI-powered network threat detection platform, built for the Omnikon National Hackathon 2026 | Python, ML, Web | — | — |
+| 🏫 **CollegeSphere** | College comparison, admissions predictor, mobile-responsive UI | Next.js 15, TypeScript, Tailwind, Prisma, Neon, Vercel | [Repo](https://github.com/Prem-0007/College_Discovery_Demo-Task) | — |
+| 🍔 **FoodRush** | Full food delivery app with Stripe payments and an AI review analyzer | MERN, Stripe | [Repo](https://github.com/Prem-0007/Foodrush) | — |
+| 📦 **Inventory Management System** | Role-based inventory app with auth and dashboards | MERN, Vercel | [Repo](https://github.com/Prem-0007/Inventory_Management_System) | [Live](https://inventory-management-system-4a65.vercel.app/login) |
+| 🔐 **Network Threat & Intrusion Profiler** | Intrusion detection on the NSL-KDD dataset | Python, Random Forest, Isolation Forest | [Repo](https://github.com/Prem-0007/Cybersecurity_Intrusion_Profiler) | — |
+| 📈 **Sales Forecasting & Demand Intelligence** | EDA, forecasting, clustering and an interactive dashboard | SARIMA, Prophet, XGBoost, K-Means, Streamlit | [Repo](https://github.com/Prem-0007/SalesForecasting_BallaPremKumar) | — |
+| 🎤 **Interview Trainer Agent** | RAG-based interview coach with ATS resume analysis and PDF export | IBM watsonx.ai, FAISS, HuggingFace | [Repo](https://github.com/Prem-0007/IBM_PROJECT_PREM) | — |
+| ♻️ **AI WasteWise** | Smart waste segregation & sustainability assistant (SDG 12 / 11 / 13) | React, Vite, LLM, Vercel | [Repo](https://github.com/Prem-0007/AI-WasteWise-Sustainability) | — |
+| 💼 **CareerVerse** | Job portal backend | Node.js, Express | — | — |
+| 🎓 **EventHive** | Event management app with glassmorphic UI and dark/light mode | MERN | [Repo](https://github.com/Prem-0007/event_management_system) | — |
+| 📚 **EduSphere** | Learning management system | MERN | [Repo](https://github.com/Prem-0007/learning_management_system) | — |
+| 🏥 **MedCore** | Hospital management system | MERN | [Repo](https://github.com/Prem-0007/Hospital_Management_System) | — |
+| 🍽️ **TastyBite** | Food ordering website | MERN | [Repo](https://github.com/Prem-0007/Food_Ordering_Website) | — |
+| 🏭 **MES Control** | Industrial production monitoring system | MERN | [Repo](https://github.com/Prem-0007/Industrial_Production_Monitoring_System) | — |
+| 🌐 **Personal Portfolio** | Live portfolio with projects, experience and certifications | HTML, CSS, JS, Vercel | — | [Live](https://prem-portfolio-six-tau.vercel.app) |
 
 [All repositories](https://github.com/Prem-0007?tab=repositories) · [All merged pull requests](https://github.com/search?q=author%3APrem-0007+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
