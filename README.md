@@ -12,6 +12,7 @@
   <a href="https://github.com/Prem-0007"><img src="https://img.shields.io/badge/GITHUB-PREM--0007-0d1117?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=39ff14" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/Prem_0007/"><img src="https://img.shields.io/badge/LEETCODE-PREM__0007-0d1117?style=for-the-badge&labelColor=0d1117&logo=leetcode&logoColor=39ff14" alt="LeetCode" /></a>
   <a href="https://jumpshare.com/share/3bjQoflX7Cc41k19zm5w"><img src="https://img.shields.io/badge/RESUME-DOWNLOAD-0d1117?style=for-the-badge&labelColor=0d1117&logo=readme&logoColor=39ff14" alt="Resume" /></a>
+  <a href="https://github.com/sponsors/Prem-0007"><img src="https://img.shields.io/badge/SPONSOR-SUPPORT_MY_WORK-0d1117?style=for-the-badge&labelColor=0d1117&logo=githubsponsors&logoColor=39ff14" alt="Sponsor" /></a>
 </p>
 
 
@@ -102,6 +103,19 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Prem-0007/Prem-0007/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39ff14,100:00ffd5&height=2" width="100%" alt="" />
+
+## `>_ support`
+
+<p align="center">
+  <a href="https://github.com/sponsors/Prem-0007"><img src="https://img.shields.io/badge/💚_SPONSOR_ON_GITHUB-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=39ff14" alt="Sponsor on GitHub" /></a>
+  <!-- Optional: uncomment and add your Buy Me a Coffee username
+  <a href="https://buymeacoffee.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/BUY_ME_A_COFFEE-0d1117?style=for-the-badge&logo=buymeacoffee&logoColor=39ff14" alt="Buy me a coffee" /></a>
+  -->
+</p>
+
+<p align="center"><sub>If my projects helped you, consider fueling the next build ⚡</sub></p>
 
 <p align="center"><code>&gt; code • learn • build • repeat_</code></p>
 
