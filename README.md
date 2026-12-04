@@ -1,4 +1,4 @@
-<p align="center">
+<meta name="google-site-verification" content="cG-4QkIaYHwuIFACfswmK8891vZhSSs4tt-sks0uc2I" /><p align="center">
   <img src="./assets/glitch-header.svg" alt="Prem Kumar. Full stack developer, AI/ML, cybersecurity." width="100%" />
 </p>
 
