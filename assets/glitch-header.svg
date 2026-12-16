@@ -62,6 +62,6 @@
 
   <rect x="150" y="116" width="600" height="2" fill="url(#fade)"/>
 
-  <text class="sub" x="450" y="152">&gt; FULL STACK DEV // AI-ML // CYBERSEC<tspan class="cur">_</tspan></text>
+  <text class="sub" x="450" y="152">&gt; FULL STACK DEV // AI-ML <tspan class="cur">_</tspan></text>
   <text x="450" y="181" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="4" fill="#6fa38a">MERN · NEXT.JS · PYTHON · HACKATHON BUILDER</text>
 </svg>
