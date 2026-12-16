@@ -1,5 +1,5 @@
 
-  <img src="./assets/glitch-header.svg" alt="Prem Kumar. Full stack developer, AI/ML, cybersecurity." width="100%" />
+  <img src="./assets/glitch-header.svg" alt="Prem Kumar. Full stack developer, AI/ML." width="100%" />
 </p>
 
 <p align="center">
